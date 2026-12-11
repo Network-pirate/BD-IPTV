@@ -1,10 +1,10 @@
 BD-IPTV Playlist Builder — build report
 
-Master source entries: 11403
+Master source entries: 11431
 Bangladesh-origin section entries: 27
 Favorites placed after Bangladesh: 25
-Remaining master entries: 11351
-Total output entries: 11403
+Remaining master entries: 11379
+Total output entries: 11431
 Master entries without tvg-id: 0
 Favorites retained from previous output (possibly stale): 0
 
