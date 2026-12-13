@@ -1,10 +1,10 @@
 BD-IPTV Playlist Builder — build report
 
-Master source entries: 11379
+Master source entries: 11428
 Bangladesh-origin section entries: 27
-Favorites placed after Bangladesh: 25
-Remaining master entries: 11327
-Total output entries: 11379
+Favorites placed after Bangladesh: 24
+Remaining master entries: 11377
+Total output entries: 11428
 Master entries without tvg-id: 0
 Favorites retained from previous output (possibly stale): 0
 
@@ -21,7 +21,6 @@ Resolved favorites:
   28. Star Bharat -> Star Bharat (576p) (exact title (quality/status labels ignored))
   37. Star Sports khel -> Star Sports Khel (1080p) (exact title (quality/status labels ignored))
   44. Cartoon Network Latin America South Atlantic -> Cartoon Network Latin America South Atlantic (1080p) (exact title (quality/status labels ignored))
-  47. Nickelodeon (india) -> Nickelodeon (India) (exact title (quality/status labels ignored))
   49. NickOnline HD -> NickOnline HD (720p) (exact title (quality/status labels ignored))
   50. Disney Channel (United States) -> Disney Channel (United States) (720p) (exact title (quality/status labels ignored))
   51. Disney Channel Latin America -> Disney Channel Latin America (1080p) (exact title (quality/status labels ignored))
@@ -73,6 +72,7 @@ Unresolved favorites (entries remain elsewhere in playlist):
   43. Sony Sports Ten 3: no exact title or tvg-id match; enter the exact tvg-id instead of guessing
   45. Cartoon Network Latin America South Pacific: no exact title or tvg-id match; enter the exact tvg-id instead of guessing
   46. Nick jr. (india): no exact title or tvg-id match; enter the exact tvg-id instead of guessing
+  47. Nickelodeon (india): no exact title or tvg-id match; enter the exact tvg-id instead of guessing
   48. Nickelodeon (United Kingdom): no exact title or tvg-id match; enter the exact tvg-id instead of guessing
   57. Discovery Channel: no exact title or tvg-id match; enter the exact tvg-id instead of guessing
   58. Hungama TV: no exact title or tvg-id match; enter the exact tvg-id instead of guessing
