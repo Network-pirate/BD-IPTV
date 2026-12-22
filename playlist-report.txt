@@ -1,10 +1,10 @@
 BD-IPTV Playlist Builder — build report
 
-Master source entries: 11593
+Master source entries: 11592
 Bangladesh-origin section entries: 27
 Favorites placed after Bangladesh: 25
-Remaining master entries: 11541
-Total output entries: 11593
+Remaining master entries: 11540
+Total output entries: 11592
 Master entries without tvg-id: 0
 Favorites retained from previous output (possibly stale): 0
 
@@ -23,7 +23,7 @@ Resolved favorites:
   44. Cartoon Network Latin America South Atlantic -> Cartoon Network Latin America South Atlantic (1080p) (exact title (quality/status labels ignored))
   48. Nickelodeon (United Kingdom) -> Nickelodeon (United Kingdom) (1080p) (exact title (quality/status labels ignored))
   49. NickOnline HD -> NickOnline HD (720p) (exact title (quality/status labels ignored))
-  50. Disney Channel (United States) -> Disney Channel (United States) (1080p) (exact title (quality/status labels ignored))
+  50. Disney Channel (United States) -> Disney Channel (United States) (720p) (exact title (quality/status labels ignored))
   51. Disney Channel Latin America -> Disney Channel Latin America (1080p) (exact title (quality/status labels ignored))
   52. Disney Channel Latin America Center -> Disney Channel Latin America Center (1080p) (exact title (quality/status labels ignored))
   53. Disney jr. Latin America -> Disney Jr. Latin America (1080p) (exact title (quality/status labels ignored))
