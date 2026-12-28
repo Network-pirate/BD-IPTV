@@ -1,10 +1,10 @@
 BD-IPTV Playlist Builder — build report
 
-Master source entries: 11520
+Master source entries: 11120
 Bangladesh-origin section entries: 27
-Favorites placed after Bangladesh: 28
-Remaining master entries: 11465
-Total output entries: 11520
+Favorites placed after Bangladesh: 27
+Remaining master entries: 11066
+Total output entries: 11120
 Master entries without tvg-id: 0
 Favorites retained from previous output (possibly stale): 0
 
@@ -18,7 +18,6 @@ Resolved favorites:
   12. Zee Cinema HD -> Zee Cinema HD (1080p) (exact title (quality/status labels ignored))
   19. Colors Cineplex -> Colors Cineplex (576p) (exact title (quality/status labels ignored))
   22. Aakaash Aath -> Aakaash Aath (576p) (exact title (quality/status labels ignored))
-  24. Zee TV -> Zee TV (576p) (exact title (quality/status labels ignored))
   25. Khushboo bangla -> Khushboo Bangla (720p) (exact title (quality/status labels ignored))
   29. Star Bharat -> Star Bharat (576p) (exact title (quality/status labels ignored))
   38. Star Sports khel -> Star Sports Khel (1080p) (exact title (quality/status labels ignored))
@@ -26,7 +25,7 @@ Resolved favorites:
   46. Cartoon Network Latin America South Pacific -> Cartoon Network Latin America South Pacific (576p) (exact title (quality/status labels ignored))
   49. Nickelodeon (United Kingdom) -> Nickelodeon (United Kingdom) (1080p) (exact title (quality/status labels ignored))
   50. NickOnline HD -> NickOnline HD (720p) (exact title (quality/status labels ignored))
-  51. Disney Channel (United States) -> Disney Channel (United States) (720p) (exact title (quality/status labels ignored))
+  51. Disney Channel (United States) -> Disney Channel (United States) (720p) [Geo-blocked] (exact title (quality/status labels ignored))
   52. Disney Channel Latin America -> Disney Channel Latin America (1080p) (exact title (quality/status labels ignored))
   53. Disney Channel Latin America Center -> Disney Channel Latin America Center (1080p) (exact title (quality/status labels ignored))
   54. Disney jr. Latin America -> Disney Jr. Latin America (1080p) (exact title (quality/status labels ignored))
@@ -56,6 +55,7 @@ Unresolved favorites (entries remain elsewhere in playlist):
   20. Colors Bangla: no exact title or tvg-id match; enter the exact tvg-id instead of guessing
   21. Zee Bangla Cinema: no exact title or tvg-id match; enter the exact tvg-id instead of guessing
   23. Sun Bangla: no exact title or tvg-id match; enter the exact tvg-id instead of guessing
+  24. Zee TV: no exact title or tvg-id match; enter the exact tvg-id instead of guessing
   26. Colors TV: no exact title or tvg-id match; enter the exact tvg-id instead of guessing
   27. Sony Entertainment Television (SET): no exact title or tvg-id match; enter the exact tvg-id instead of guessing
   28. &TV: ambiguous exact title: +TV (576p) [Geo-blocked]; TV+ (1080p)
