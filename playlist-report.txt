@@ -1,10 +1,10 @@
 BD-IPTV Playlist Builder — build report
 
-Master source entries: 11120
+Master source entries: 11148
 Bangladesh-origin section entries: 27
 Favorites placed after Bangladesh: 27
-Remaining master entries: 11066
-Total output entries: 11120
+Remaining master entries: 11094
+Total output entries: 11148
 Master entries without tvg-id: 0
 Favorites retained from previous output (possibly stale): 0
 
@@ -32,7 +32,7 @@ Resolved favorites:
   55. Disney jr. Latin America North HD -> Disney Jr. Latin America North HD (1080p) (exact title (quality/status labels ignored))
   56. Disney jr. Latin America South -> Disney Jr. Latin America South (1080p) (exact title (quality/status labels ignored))
   57. Disney jr. Latin America South HD -> Disney Jr. Latin America South HD (1080p) (exact title (quality/status labels ignored))
-  61. National Geographic (United States) -> National Geographic (United States) (720p) (exact title (quality/status labels ignored))
+  61. National Geographic (United States) -> National Geographic (United States) (1080p) (exact title (quality/status labels ignored))
   66. Goldmines -> Goldmines (576p) (exact title (quality/status labels ignored))
   68. Goldmines Bollywood -> Goldmines Bollywood (576p) (exact title (quality/status labels ignored))
   69. Goldmines movies -> Goldmines Movies (576p) (exact title (quality/status labels ignored))
